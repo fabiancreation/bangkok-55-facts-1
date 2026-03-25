@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>55 Facts About Bangkok — The City Behind the Chaos</title>
+  <meta name="description" content="55 deeply researched facts that decode Bangkok's culture. Not a guidebook — a cultural decoder written from years of living in the city.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FBF8F3;
+      --bg-alt: #F3ECE0;
+      --bg-warm: #EDE4D4;
+      --text: #2A2118;
+      --text-muted: #7A6E62;
+      --text-light: #A89B8E;
+      --accent: #C4572A;
+      --accent-hover: #A84820;
+      --accent-light: rgba(196, 87, 42, 0.08);
+      --gold: #B8923E;
+      --gold-light: #D4B06A;
+      --gold-pale: rgba(184, 146, 62, 0.12);
+      --warm: #E8D5BC;
+      --border: rgba(42, 33, 24, 0.08);
+      --serif: 'Libre Bodoni', Georgia, 'Times New Roman', serif;
+      --sans: 'Outfit', -apple-system, 'Segoe UI', Helvetica, sans-serif;
+      --max-w: 1200px;
+      --section-py: clamp(4rem, 8vw, 7rem);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--bg);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    /* ── Typography ── */
+    h1, h2, h3, h4 {
+      font-family: var(--serif);
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    /* ── Scroll Reveal ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .reveal-scale {
+      opacity: 0;
+      transform: scale(0.95);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-scale.visible {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .stagger-1 { transition-delay: 0.08s; }
+    .stagger-2 { transition-delay: 0.16s; }
+    .stagger-3 { transition-delay: 0.24s; }
+    .stagger-4 { transition-delay: 0.32s; }
+    .stagger-5 { transition-delay: 0.4s; }
+    .stagger-6 { transition-delay: 0.48s; }
+
+    /* ── Layout ── */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 4vw, 3rem);
+    }
+
+    section {
+      padding: var(--section-py) 0;
+    }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      text-decoration: none;
+      line-height: 1;
+    }
+    .btn:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      padding: 1rem 2rem;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 8px rgba(196, 87, 42, 0.25);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(196, 87, 42, 0.3);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      padding: 0.9rem 1.8rem;
+      border: 1.5px solid var(--text);
+      font-size: 1rem;
+    }
+    .btn-secondary:hover {
+      background: var(--text);
+      color: var(--bg);
+      transform: translateY(-2px);
+    }
+
+    /* ── Eyebrow Label ── */
+    .eyebrow {
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    /* ── Section Title ── */
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      margin-bottom: 1.2rem;
+      color: var(--text);
+    }
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      line-height: 1.65;
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 1: HERO
+    ═══════════════════════════════════════════════ */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 6rem 0 4rem;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 60%;
+      height: 120%;
+      background: radial-gradient(ellipse at center, rgba(184, 146, 62, 0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Thai-inspired geometric decoration */
+    .hero-decoration {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 45%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .hero-deco-element {
+      position: absolute;
+      border: 1.5px solid var(--gold-light);
+      opacity: 0.2;
+      border-radius: 2px;
+    }
+    .hero-deco-element:nth-child(1) {
+      width: 200px; height: 200px;
+      top: 15%; right: 10%;
+      transform: rotate(45deg);
+      animation: float-slow 12s ease-in-out infinite;
+    }
+    .hero-deco-element:nth-child(2) {
+      width: 120px; height: 120px;
+      top: 35%; right: 25%;
+      transform: rotate(45deg);
+      animation: float-slow 10s ease-in-out infinite reverse;
+      opacity: 0.15;
+    }
+    .hero-deco-element:nth-child(3) {
+      width: 300px; height: 300px;
+      top: 50%; right: -5%;
+      transform: rotate(45deg);
+      animation: float-slow 15s ease-in-out infinite;
+      opacity: 0.1;
+    }
+    .hero-deco-element:nth-child(4) {
+      width: 80px; height: 80px;
+      top: 20%; right: 35%;
+      transform: rotate(45deg);
+      border-color: var(--accent);
+      animation: float-slow 8s ease-in-out infinite;
+      opacity: 0.12;
+    }
+    .hero-deco-element:nth-child(5) {
+      width: 160px; height: 160px;
+      bottom: 20%; right: 15%;
+      transform: rotate(45deg);
+      animation: float-slow 14s ease-in-out infinite reverse;
+      opacity: 0.08;
+    }
+    /* Spire silhouette */
+    .hero-spire {
+      position: absolute;
+      right: 18%;
+      bottom: 0;
+      width: 3px;
+      height: 55%;
+      background: linear-gradient(to top, var(--gold-light), transparent);
+      opacity: 0.12;
+    }
+    .hero-spire::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 0;
+      border-left: 12px solid transparent;
+      border-right: 12px solid transparent;
+      border-bottom: 30px solid var(--gold-light);
+      opacity: 0.6;
+    }
+    .hero-spire-2 {
+      position: absolute;
+      right: 30%;
+      bottom: 0;
+      width: 2px;
+      height: 40%;
+      background: linear-gradient(to top, var(--gold-light), transparent);
+      opacity: 0.08;
+    }
+
+    @keyframes float-slow {
+      0%, 100% { transform: rotate(45deg) translateY(0); }
+      50% { transform: rotate(45deg) translateY(-15px); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 620px;
+    }
+    .hero-eyebrow {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: hero-fade-in 0.8s 0.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero h1 {
+      font-size: clamp(2.6rem, 5.5vw, 4.2rem);
+      font-weight: 700;
+      line-height: 1.08;
+      margin-bottom: 0.4rem;
+      opacity: 0;
+      animation: hero-fade-up 0.9s 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+    .hero-subtitle {
+      font-family: var(--serif);
+      font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+      font-weight: 400;
+      font-style: italic;
+      color: var(--text-muted);
+      margin-bottom: 1.8rem;
+      opacity: 0;
+      animation: hero-fade-up 0.9s 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-description {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 2.2rem;
+      max-width: 520px;
+      opacity: 0;
+      animation: hero-fade-up 0.9s 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-ctas {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+      opacity: 0;
+      animation: hero-fade-up 0.9s 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      opacity: 0;
+      animation: hero-fade-up 0.9s 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-stat {
+      text-align: left;
+    }
+    .hero-stat-number {
+      font-family: var(--serif);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 0.82rem;
+      color: var(--text-light);
+      margin-top: 0.25rem;
+      font-weight: 500;
+    }
+
+    @keyframes hero-fade-in {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes hero-fade-up {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 2: TRUST BAR
+    ═══════════════════════════════════════════════ */
+    .trust-bar {
+      background: var(--bg-alt);
+      padding: 2.5rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .trust-bar-inner {
+      display: flex;
+      justify-content: center;
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .trust-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 3: PROBLEM
+    ═══════════════════════════════════════════════ */
+    .problem {
+      background: var(--bg);
+    }
+    .problem-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3.5rem;
+    }
+    .problem-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .problem-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: default;
+    }
+    .problem-card:hover {
+      border-color: var(--warm);
+      box-shadow: 0 8px 30px rgba(42, 33, 24, 0.06);
+      transform: translateY(-3px);
+    }
+    .problem-card-number {
+      font-family: var(--serif);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--bg-warm);
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+    .problem-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.8rem;
+      line-height: 1.3;
+    }
+    .problem-card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 4: WHAT THIS BOOK IS
+    ═══════════════════════════════════════════════ */
+    .decoder {
+      background: var(--bg-alt);
+    }
+    .decoder-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+    .decoder-text .section-subtitle {
+      margin-bottom: 2rem;
+    }
+    .decoder-quote {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--text-muted);
+      padding-left: 1.5rem;
+      border-left: 3px solid var(--gold);
+      margin: 2rem 0;
+      line-height: 1.6;
+    }
+    .decoder-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .decoder-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+      line-height: 1.55;
+    }
+    .decoder-features li svg {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+
+    /* Structure visual */
+    .decoder-visual {
+      position: relative;
+    }
+    .structure-block {
+      background: #fff;
+      border-radius: 8px;
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 0.75rem;
+      border-left: 3px solid transparent;
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+    .structure-block:hover {
+      transform: translateX(4px);
+      box-shadow: 0 4px 15px rgba(42, 33, 24, 0.06);
+    }
+    .structure-block:nth-child(1) { border-left-color: var(--accent); }
+    .structure-block:nth-child(2) { border-left-color: var(--gold); }
+    .structure-block:nth-child(3) { border-left-color: #7B9E6B; }
+    .structure-block:nth-child(4) { border-left-color: #6B8A9E; }
+    .structure-block:nth-child(5) { border-left-color: var(--text-light); }
+    .structure-number {
+      font-family: var(--serif);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.15rem;
+    }
+    .structure-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .structure-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 5: SAMPLE FACTS
+    ═══════════════════════════════════════════════ */
+    .sample-facts {
+      background: var(--bg);
+    }
+    .sample-facts-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+    .fact-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+    .fact-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--accent));
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .fact-card:hover {
+      border-color: var(--warm);
+      box-shadow: 0 12px 35px rgba(42, 33, 24, 0.07);
+      transform: translateY(-4px);
+    }
+    .fact-card:hover::before { opacity: 1; }
+    .fact-number {
+      font-family: var(--serif);
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--bg-warm);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .fact-card h3 {
+      font-size: 1.1rem;
+      line-height: 1.3;
+      margin-bottom: 0.8rem;
+    }
+    .fact-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+    .sample-facts-footer {
+      text-align: center;
+      margin-top: 3rem;
+    }
+    .sample-facts-footer p {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--text-muted);
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 6: WHAT'S INSIDE (CATEGORIES)
+    ═══════════════════════════════════════════════ */
+    .categories {
+      background: var(--bg-alt);
+    }
+    .categories-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .category-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: default;
+    }
+    .category-card:hover {
+      border-color: var(--warm);
+      box-shadow: 0 8px 25px rgba(42, 33, 24, 0.06);
+      transform: translateY(-3px);
+    }
+    .category-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.2rem;
+    }
+    .category-icon svg {
+      width: 22px;
+      height: 22px;
+    }
+    .category-icon-1 { background: rgba(196, 87, 42, 0.1); color: var(--accent); }
+    .category-icon-2 { background: rgba(184, 146, 62, 0.12); color: var(--gold); }
+    .category-icon-3 { background: rgba(123, 158, 107, 0.12); color: #5E8A4B; }
+    .category-icon-4 { background: rgba(107, 138, 158, 0.12); color: #4B7A8A; }
+    .category-icon-5 { background: rgba(158, 107, 138, 0.12); color: #8A4B6E; }
+    .category-icon-6 { background: rgba(42, 33, 24, 0.08); color: var(--text-muted); }
+
+    .category-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+      line-height: 1.3;
+    }
+    .category-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 7: WHO THIS IS FOR
+    ═══════════════════════════════════════════════ */
+    .audience {
+      background: var(--bg);
+    }
+    .audience-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+    .audience-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .audience-col {
+      background: #fff;
+      border-radius: 10px;
+      padding: 2.5rem;
+      border: 1px solid var(--border);
+    }
+    .audience-col-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .audience-col-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .audience-col-icon svg { width: 18px; height: 18px; }
+    .audience-col-icon.yes { background: rgba(123, 158, 107, 0.15); color: #5E8A4B; }
+    .audience-col-icon.no { background: rgba(196, 87, 42, 0.1); color: var(--accent); }
+    .audience-col h3 {
+      font-size: 1.1rem;
+    }
+    .audience-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+    .audience-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+    .audience-list li svg {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+    }
+    .audience-list.yes li svg { color: #5E8A4B; }
+    .audience-list.no li svg { color: var(--text-light); }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 8: ABOUT THE AUTHOR
+    ═══════════════════════════════════════════════ */
+    .author {
+      background: var(--bg-alt);
+    }
+    .author-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+    .author-visual {
+      position: relative;
+    }
+    .author-image-placeholder {
+      width: 100%;
+      aspect-ratio: 4/5;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--bg-warm) 0%, var(--warm) 50%, var(--bg-alt) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .author-image-placeholder::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 20px,
+        rgba(184, 146, 62, 0.03) 20px,
+        rgba(184, 146, 62, 0.03) 21px
+      );
+    }
+    .author-badges {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .author-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 100px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+    .author-badge svg {
+      width: 14px;
+      height: 14px;
+      color: var(--gold);
+    }
+    .author-text h2 {
+      margin-bottom: 1.5rem;
+    }
+    .author-text p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+    .author-text p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 9: TESTIMONIALS
+    ═══════════════════════════════════════════════ */
+    /* PLACEHOLDER: Replace these testimonials with real reader reviews */
+    .testimonials {
+      background: var(--bg);
+    }
+    .testimonials-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .testimonial-card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+    .testimonial-card:hover {
+      border-color: var(--warm);
+      box-shadow: 0 8px 25px rgba(42, 33, 24, 0.06);
+    }
+    .testimonial-stars {
+      display: flex;
+      gap: 2px;
+      margin-bottom: 1rem;
+    }
+    .testimonial-stars svg {
+      width: 16px;
+      height: 16px;
+      color: var(--gold);
+      fill: var(--gold);
+    }
+    .testimonial-card blockquote {
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+      font-style: italic;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .testimonial-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--bg-alt);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+    .testimonial-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .testimonial-role {
+      font-size: 0.8rem;
+      color: var(--text-light);
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 10: PRICING / CTA
+    ═══════════════════════════════════════════════ */
+    .pricing {
+      background: var(--bg-alt);
+    }
+    .pricing-card {
+      max-width: 540px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 14px;
+      padding: clamp(2rem, 4vw, 3rem);
+      border: 1px solid var(--border);
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(42, 33, 24, 0.06);
+      position: relative;
+      overflow: hidden;
+    }
+    .pricing-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--accent));
+    }
+    .pricing-card h2 {
+      font-size: 1.6rem;
+      margin-bottom: 0.3rem;
+    }
+    .pricing-edition {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+    /* PLACEHOLDER: Replace $XX with actual price */
+    .pricing-price {
+      margin-bottom: 2rem;
+    }
+    .pricing-amount {
+      font-family: var(--serif);
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1;
+    }
+    .pricing-currency {
+      font-size: 1.5rem;
+      vertical-align: super;
+      margin-right: 0.1rem;
+    }
+    .pricing-note {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin-top: 0.4rem;
+    }
+    .pricing-features {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+    .pricing-features li {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+    .pricing-features li svg {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      color: #5E8A4B;
+    }
+    .pricing-cta {
+      width: 100%;
+      padding: 1.15rem;
+      font-size: 1.1rem;
+    }
+    .pricing-guarantee {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+    .pricing-guarantee svg {
+      width: 16px;
+      height: 16px;
+      color: var(--text-light);
+    }
+    .pricing-trust {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      color: var(--text-light);
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 11: FAQ
+    ═══════════════════════════════════════════════ */
+    .faq {
+      background: var(--bg);
+    }
+    .faq-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3rem;
+    }
+    .faq-list {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-item:first-child {
+      border-top: 1px solid var(--border);
+    }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 1.3rem 0;
+      font-family: var(--sans);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      transition: color 0.2s ease;
+    }
+    .faq-question:hover {
+      color: var(--accent);
+    }
+    .faq-question:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--text-light);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1), padding 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-answer-inner {
+      padding-bottom: 1.3rem;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* ═══════════════════════════════════════════════
+       SECTION 12: FINAL CTA
+    ═══════════════════════════════════════════════ */
+    .final-cta {
+      background: var(--text);
+      color: #fff;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 30% 50%, rgba(184, 146, 62, 0.08) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .final-cta-content {
+      position: relative;
+      z-index: 2;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .final-cta h2 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      color: #fff;
+      margin-bottom: 1.2rem;
+      line-height: 1.15;
+    }
+    .final-cta h2 em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+    .final-cta p {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+    }
+    .final-cta .btn-primary {
+      background: var(--gold);
+      box-shadow: 0 2px 12px rgba(184, 146, 62, 0.35);
+    }
+    .final-cta .btn-primary:hover {
+      background: var(--gold-light);
+      box-shadow: 0 6px 24px rgba(184, 146, 62, 0.4);
+    }
+    .final-cta-trust {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.4);
+    }
+
+    /* ═══════════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════════ */
+    .footer {
+      background: var(--text);
+      padding: 2rem 0;
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .footer p {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ═══════════════════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════════════════ */
+    @media (max-width: 900px) {
+      .decoder-grid,
+      .author-content,
+      .audience-grid {
+        grid-template-columns: 1fr;
+      }
+      .facts-grid {
+        grid-template-columns: 1fr;
+      }
+      .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-decoration {
+        display: none;
+      }
+      .author-image-placeholder {
+        max-width: 360px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body { font-size: 15px; }
+      .hero { min-height: auto; padding: 5rem 0 3rem; }
+      .hero-stats { gap: 1.5rem; }
+      .categories-grid { grid-template-columns: 1fr; }
+      .problem-cards { grid-template-columns: 1fr; }
+      .trust-bar-inner { flex-direction: column; align-items: center; gap: 1rem; }
+      .audience-grid { gap: 1rem; }
+    }
+
+    /* ── Reduced motion ── */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .reveal-left, .reveal-right, .reveal-scale {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .hero-eyebrow, .hero h1, .hero-subtitle,
+      .hero-description, .hero-ctas, .hero-stats {
+        opacity: 1;
+        animation: none;
+      }
+      .hero-deco-element { animation: none; }
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════ SECTION 1: HERO ═══════════ -->
+  <section class="hero">
+    <div class="hero-decoration" aria-hidden="true">
+      <div class="hero-deco-element"></div>
+      <div class="hero-deco-element"></div>
+      <div class="hero-deco-element"></div>
+      <div class="hero-deco-element"></div>
+      <div class="hero-deco-element"></div>
+      <div class="hero-spire"></div>
+      <div class="hero-spire-2"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-eyebrow">A Cultural Decoder in 55 Chapters</span>
+        <h1>55 Facts About<br>Bangkok</h1>
+        <p class="hero-subtitle">The city behind the chaos</p>
+        <p class="hero-description">
+          Every chapter begins on a Bangkok street corner and ends with an understanding you didn't have before. Not a guidebook. Not trivia. The deep logic of a city that rewards those who look closer.
+        </p>
+        <div class="hero-ctas">
+          <a href="#pricing" class="btn btn-primary">Get the Book</a>
+          <a href="#sample-facts" class="btn btn-secondary">Read a Sample Fact</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number">55</div>
+            <div class="hero-stat-label">Facts</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">800+</div>
+            <div class="hero-stat-label">Words per Fact</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">100%</div>
+            <div class="hero-stat-label">Verified Research</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 2: TRUST BAR ═══════════ -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-bar-inner">
+        <div class="trust-item reveal stagger-1">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Written from years of living in Bangkok
+        </div>
+        <div class="trust-item reveal stagger-2">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Every claim fact-checked with primary sources
+        </div>
+        <div class="trust-item reveal stagger-3">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          Culture explained, not just listed
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════ SECTION 3: PROBLEM ═══════════ -->
+  <section class="problem">
+    <div class="container">
+      <div class="problem-header">
+        <span class="eyebrow reveal">The Gap</span>
+        <h2 class="section-title reveal stagger-1">You've Been to Bangkok.<br>But Have You <em>Understood</em> It?</h2>
+      </div>
+      <div class="problem-cards">
+        <div class="problem-card reveal stagger-1">
+          <div class="problem-card-number">01</div>
+          <h3>Travel guides show you the surface</h3>
+          <p>"Visit Wat Pho, try pad thai, take a tuk-tuk." But nobody explains why monks collect alms at dawn, what the taxi colors mean, or why every 7-Eleven plays a specific melody at 8 AM and 6 PM.</p>
+        </div>
+        <div class="problem-card reveal stagger-2">
+          <div class="problem-card-number">02</div>
+          <h3>The real culture stays invisible</h3>
+          <p>Spirit houses, the monarchy woven into daily life, a relationship to food that goes far beyond flavor. These aren't secrets — they've just never been explained for outsiders.</p>
+        </div>
+        <div class="problem-card reveal stagger-3">
+          <div class="problem-card-number">03</div>
+          <h3>Most books romanticize or skim</h3>
+          <p>One paragraph about "fascinating Thai culture" and on to hotel recommendations. The city deserves better. So do you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 4: WHAT THIS BOOK IS ═══════════ -->
+  <section class="decoder">
+    <div class="container">
+      <div class="decoder-grid">
+        <div class="decoder-text">
+          <span class="eyebrow reveal">What This Book Is</span>
+          <h2 class="section-title reveal stagger-1">Not a Guidebook.<br>A Cultural Decoder.</h2>
+          <p class="section-subtitle reveal stagger-2">Every fact follows the same five-block structure — designed to take you from a vivid street-level scene to a genuine understanding of the culture underneath.</p>
+          <blockquote class="decoder-quote reveal stagger-3">
+            Think of it as 55 short essays, each one a window into a different corner of Bangkok life.
+          </blockquote>
+          <ul class="decoder-features reveal stagger-4">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              5 structured blocks per fact — scene, context, relevance, example, research
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              800–1,200 words each — enough depth to actually understand
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Research notes with primary sources in every chapter
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Cultural context, not trivia — the why, not just the what
+            </li>
+          </ul>
+        </div>
+        <div class="decoder-visual reveal-right stagger-2">
+          <div class="structure-block">
+            <div class="structure-number">Block 1</div>
+            <div class="structure-name">The Scene</div>
+            <div class="structure-desc">A vivid opening that drops you onto a Bangkok street</div>
+          </div>
+          <div class="structure-block">
+            <div class="structure-number">Block 2</div>
+            <div class="structure-name">The Context</div>
+            <div class="structure-desc">The cultural or historical explanation behind what you're seeing</div>
+          </div>
+          <div class="structure-block">
+            <div class="structure-number">Block 3</div>
+            <div class="structure-name">The Relevance</div>
+            <div class="structure-desc">Why this matters in everyday Bangkok life</div>
+          </div>
+          <div class="structure-block">
+            <div class="structure-number">Block 4</div>
+            <div class="structure-name">The Example</div>
+            <div class="structure-desc">A concrete, specific illustration you can relate to</div>
+          </div>
+          <div class="structure-block">
+            <div class="structure-number">Block 5</div>
+            <div class="structure-name">The Research Note</div>
+            <div class="structure-desc">Sources, data, and further reading</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 5: SAMPLE FACTS ═══════════ -->
+  <section class="sample-facts" id="sample-facts">
+    <div class="container">
+      <div class="sample-facts-header">
+        <span class="eyebrow reveal">Preview</span>
+        <h2 class="section-title reveal stagger-1">A Few Facts to<br>Get You Started</h2>
+      </div>
+      <div class="facts-grid">
+        <div class="fact-card reveal stagger-1">
+          <div class="fact-number">#3</div>
+          <h3>Bangkok's Full Name Is the Longest City Name on Earth</h3>
+          <p>168 characters in its ceremonial form — a Pali-Sanskrit poem compressed into a single name. Every Thai schoolchild memorizes it. Most foreigners never hear it once.</p>
+        </div>
+        <div class="fact-card reveal stagger-2">
+          <div class="fact-number">#17</div>
+          <h3>The National Anthem Plays Twice a Day — and Everyone Stops</h3>
+          <p>At 8 AM and 6 PM, the anthem plays across the city. People stand still. Conversations pause mid-sentence. The social expectation is absolute.</p>
+        </div>
+        <div class="fact-card reveal stagger-3">
+          <div class="fact-number">#34</div>
+          <h3>Spirit Houses Aren't Decoration — They're Real Estate for Ghosts</h3>
+          <p>Miniature temples in front of every building house the spirits displaced during construction. Daily offerings. Neglect is considered genuinely dangerous.</p>
+        </div>
+        <div class="fact-card reveal stagger-4">
+          <div class="fact-number">#41</div>
+          <h3>Street Food Vendors Inherit Their Spots Like Property</h3>
+          <p>The pad thai woman on Sukhumvit? Her grandmother stood in the same spot. Informal agreements older than any urban planning document in the city.</p>
+        </div>
+      </div>
+      <div class="sample-facts-footer reveal">
+        <p>These are 4 of 55 — each one this deep, this researched, this alive.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 6: CATEGORIES ═══════════ -->
+  <section class="categories">
+    <div class="container">
+      <div class="categories-header">
+        <span class="eyebrow reveal">What's Inside</span>
+        <h2 class="section-title reveal stagger-1">55 Facts Across Every Layer<br>of Bangkok Life</h2>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card reveal stagger-1">
+          <div class="category-icon category-icon-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Religion &amp; Spirituality</h3>
+          <p>Monks, merit-making, spirit houses, amulet markets, the Buddhist calendar and its invisible influence on daily decisions.</p>
+        </div>
+        <div class="category-card reveal stagger-2">
+          <div class="category-icon category-icon-2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3>Food &amp; Street Culture</h3>
+          <p>Five meals a day, inherited food spots, the social rules of shared meals, and why Bangkok eats differently from anywhere else.</p>
+        </div>
+        <div class="category-card reveal stagger-3">
+          <div class="category-icon category-icon-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>Monarchy &amp; Society</h3>
+          <p>The royal role in daily life, colors of the week, language hierarchies, the national anthem, and what reverence looks like up close.</p>
+        </div>
+        <div class="category-card reveal stagger-4">
+          <div class="category-icon category-icon-4">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h3>Urban Life &amp; Infrastructure</h3>
+          <p>Color-coded taxis, annual floods, the canal system that defined the city, and the organized chaos of public transport.</p>
+        </div>
+        <div class="category-card reveal stagger-5">
+          <div class="category-icon category-icon-5">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Social Rules &amp; Daily Rituals</h3>
+          <p>Face culture, the wai, Thai time concepts, conflict avoidance, generosity systems, and the invisible codes that govern everything.</p>
+        </div>
+        <div class="category-card reveal stagger-6">
+          <div class="category-icon category-icon-6">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>History &amp; Hidden Stories</h3>
+          <p>Bangkok's origins as a port, the fire that reshaped old town, layers of history beneath the concrete, and stories the surface never tells.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 7: WHO THIS IS FOR ═══════════ -->
+  <section class="audience">
+    <div class="container">
+      <div class="audience-header">
+        <span class="eyebrow reveal">Is This For You?</span>
+        <h2 class="section-title reveal stagger-1">Honest Expectations</h2>
+      </div>
+      <div class="audience-grid">
+        <div class="audience-col reveal-left stagger-1">
+          <div class="audience-col-header">
+            <div class="audience-col-icon yes">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3>Perfect for you if&hellip;</h3>
+          </div>
+          <ul class="audience-list yes">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              You've visited Bangkok and sensed a deeper layer you couldn't quite reach
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              You're living in Thailand and want genuine cultural understanding
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              You're planning a trip and want the real experience, not the tourist version
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              You love culture, anthropology, or long-form travel writing
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              You want the "why" behind what you see, not just the "what"
+            </li>
+          </ul>
+        </div>
+        <div class="audience-col reveal-right stagger-2">
+          <div class="audience-col-header">
+            <div class="audience-col-icon no">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </div>
+            <h3>Not for you if&hellip;</h3>
+          </div>
+          <ul class="audience-list no">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              You want a Lonely Planet-style restaurant and hotel guide
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              You're looking for fun facts for dinner party conversation
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              You think all Southeast Asian cultures are interchangeable
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 8: ABOUT THE AUTHOR ═══════════ -->
+  <section class="author">
+    <div class="container">
+      <div class="author-content">
+        <div class="author-visual reveal-left">
+          <div class="author-image-placeholder" role="img" aria-label="Author photo placeholder"></div>
+          <div class="author-badges">
+            <span class="author-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              Bangkok Resident
+            </span>
+            <span class="author-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              Extensive Research
+            </span>
+            <span class="author-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              Thai Language Student
+            </span>
+          </div>
+        </div>
+        <div class="author-text reveal-right stagger-1">
+          <span class="eyebrow">About the Author</span>
+          <h2 class="section-title">Written From Inside Bangkok, Not About It</h2>
+          <p>This book wasn't written from a hotel balcony during a two-week trip. It comes from years of living in Bangkok — navigating the city in Thai, building friendships that taught more than any textbook, and learning to see the patterns underneath the apparent chaos.</p>
+          <p>Every fact has been verified against Thai-language primary sources, academic research, and conversations with people who live this culture every day. The goal was never to explain Thailand from the outside. It was to translate what the inside looks like — honestly, carefully, and with respect.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 9: TESTIMONIALS ═══════════ -->
+  <!-- PLACEHOLDER: Replace all testimonials below with real reader reviews -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="testimonials-header">
+        <span class="eyebrow reveal">Reader Voices</span>
+        <h2 class="section-title reveal stagger-1">What Readers Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <!-- PLACEHOLDER REVIEW 1 — Replace with real review -->
+        <div class="testimonial-card reveal stagger-1">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>"The chapter on spirit houses alone was worth the entire book. I've walked past hundreds of them without understanding a thing. Now I see them completely differently."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">M</div>
+            <div>
+              <div class="testimonial-name">Marcus J.</div>
+              <div class="testimonial-role">Expat, Bangkok</div>
+            </div>
+          </div>
+        </div>
+        <!-- PLACEHOLDER REVIEW 2 — Replace with real review -->
+        <div class="testimonial-card reveal stagger-2">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>"I read three chapters on the flight to BKK and landed feeling like I already understood the city better than after my last two trips combined. The writing pulls you right in."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div>
+              <div class="testimonial-name">Sarah K.</div>
+              <div class="testimonial-role">Traveler</div>
+            </div>
+          </div>
+        </div>
+        <!-- PLACEHOLDER REVIEW 3 — Replace with real review -->
+        <div class="testimonial-card reveal stagger-3">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>"Rare to see this level of sourcing in popular nonfiction. The research notes alone are a goldmine. Rigorous without being dry — exactly what cultural writing should be."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">D</div>
+            <div>
+              <div class="testimonial-name">Prof. David R.</div>
+              <div class="testimonial-role">Cultural Studies</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 10: PRICING ═══════════ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="pricing-card reveal-scale">
+        <span class="eyebrow" style="text-align:center;">Digital Edition</span>
+        <h2>55 Facts About Bangkok</h2>
+        <p class="pricing-edition">The complete cultural decoder</p>
+        <div class="pricing-price">
+          <!-- PLACEHOLDER: Replace $XX with actual price -->
+          <span class="pricing-amount"><span class="pricing-currency">$</span>XX</span>
+          <span class="pricing-note">One-time purchase &middot; Instant access</span>
+        </div>
+        <ul class="pricing-features">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            55 deeply researched facts (800+ words each)
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Research notes with primary sources
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Cultural glossary included
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            PDF + EPUB — read on any device
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Free lifetime updates
+          </li>
+        </ul>
+        <!-- PLACEHOLDER: Replace href with actual purchase link -->
+        <a href="#" class="btn btn-primary pricing-cta">Buy Now — Instant Access</a>
+        <div class="pricing-guarantee">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          30-Day Money-Back Guarantee
+        </div>
+        <div class="pricing-trust">
+          <span>Secure checkout</span>
+          <span>Instant delivery</span>
+          <span>No subscription</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 11: FAQ ═══════════ -->
+  <section class="faq">
+    <div class="container">
+      <div class="faq-header">
+        <span class="eyebrow reveal">Questions</span>
+        <h2 class="section-title reveal stagger-1">Frequently Asked</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal stagger-1">
+          <button class="faq-question" aria-expanded="false">
+            Is this a travel guide?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">No. This is cultural depth, not logistics. You won't find hotel recommendations or "top 10 temples" lists here. What you will find is 55 essays that explain why Bangkok works the way it does — so that when you do visit, you see a fundamentally different city.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal stagger-2">
+          <button class="faq-question" aria-expanded="false">
+            I've never been to Bangkok — will I enjoy this?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">Absolutely. Each fact is written as a self-contained essay that transports you to the city. Readers who've never set foot in Thailand say it reads like the best kind of armchair travel — vivid, specific, and full of genuine insight.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal stagger-3">
+          <button class="faq-question" aria-expanded="false">
+            How long is the book?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">55 facts, each between 800 and 1,200 words, plus a cultural glossary and research notes throughout. That's roughly 55,000–65,000 words of content — substantial enough to genuinely change how you see the city.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal stagger-4">
+          <button class="faq-question" aria-expanded="false">
+            Are the facts verified?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">Yes. Every fact includes a Research Note section citing primary sources — academic papers, Thai-language references, government data, and first-hand reporting. Nothing is presented as true without evidence to back it up.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal stagger-5">
+          <button class="faq-question" aria-expanded="false">
+            What format will I receive?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">You'll receive both PDF and EPUB files, optimized for reading on any device — phone, tablet, e-reader, or desktop. Buy once, read anywhere.</div>
+          </div>
+        </div>
+        <div class="faq-item reveal stagger-6">
+          <button class="faq-question" aria-expanded="false">
+            What if I don't like it?
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">You're covered by a 30-day money-back guarantee. If the book doesn't meet your expectations, email for a full refund — no questions asked.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 12: FINAL CTA ═══════════ -->
+  <section class="final-cta">
+    <div class="container">
+      <div class="final-cta-content">
+        <span class="eyebrow reveal" style="color: var(--gold-light);">One Book</span>
+        <h2 class="reveal stagger-1">Don't Just Visit Bangkok.<br><em>Understand It.</em></h2>
+        <p class="reveal stagger-2">55 facts. 55 stories you've never been told. One book that turns a tourist into someone who actually gets it.</p>
+        <!-- PLACEHOLDER: Replace href with actual purchase link -->
+        <a href="#pricing" class="btn btn-primary reveal stagger-3">Get the Book</a>
+        <div class="final-cta-trust reveal stagger-4">
+          <span>Instant delivery</span>
+          <span>30-day guarantee</span>
+          <span>PDF + EPUB</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 55 Facts About Bangkok. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ── Scroll Reveal (Intersection Observer) ──
+    (function() {
+      var selectors = '.reveal, .reveal-left, .reveal-right, .reveal-scale';
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      document.querySelectorAll(selectors).forEach(function(el) {
+        observer.observe(el);
+      });
+    })();
+
+    // ── FAQ Accordion ──
+    (function() {
+      var items = document.querySelectorAll('.faq-item');
+      items.forEach(function(item) {
+        var btn = item.querySelector('.faq-question');
+        var answer = item.querySelector('.faq-answer');
+        var inner = item.querySelector('.faq-answer-inner');
+
+        btn.addEventListener('click', function() {
+          var isOpen = item.classList.contains('open');
+
+          // Close all others
+          items.forEach(function(other) {
+            if (other !== item && other.classList.contains('open')) {
+              other.classList.remove('open');
+              other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+              other.querySelector('.faq-answer').style.maxHeight = '0';
+            }
+          });
+
+          if (isOpen) {
+            item.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+            answer.style.maxHeight = '0';
+          } else {
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+            answer.style.maxHeight = inner.scrollHeight + 'px';
+          }
+        });
+      });
+    })();
+
+    // ── Smooth scroll for anchor links ──
+    document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
